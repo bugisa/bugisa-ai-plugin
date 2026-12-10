@@ -18,11 +18,10 @@ This plugin connects Claude to the Bugisa real-estate office solution used by Ko
 ## 문의
 주식회사 부기사 · bugisa@bugisa.com · 070-5236-4540
 
-## 파일 구성 (Claude · ChatGPT/Codex 공용)
-같은 저장소를 두 곳에 씁니다. 도구는 모두 원격 서버(`https://bugisa.com/mcp`)에 있고, 사용법(`skills/`)도 함께 씁니다.
+## 파일 구성 (Claude · ChatGPT/Codex)
+도구는 모두 원격 서버(`https://bugisa.com/mcp`)에 있고, 두 폴더는 그 서버를 쓰도록 알려 주는 설정과 사용법(`skills/`)만 담습니다.
 
-| 파일 | 쓰는 곳 |
+| 폴더 | 쓰는 곳 |
 |---|---|
-| `.claude-plugin/plugin.json`, `.mcp.json` | Claude (이 저장소로 제출) |
-| `plugin.json`, `mcp.json`, `assets/` | ChatGPT·Codex (ZIP으로 제출) |
-| `skills/`, `README.md`, `LICENSE` | 둘 다 |
+| `claude/` | Claude 디렉터리 (이 저장소의 `claude` 폴더로 제출) |
+| `openai/` | ChatGPT·Codex (이 폴더를 ZIP으로 묶어 제출) |
