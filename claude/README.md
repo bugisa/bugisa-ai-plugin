@@ -1,16 +1,16 @@
-# 부기사 (Bugisa) plugin for Claude
+# 부기사 (Bugisa) AI 플러그인 — Claude · ChatGPT
 
-부기사 부동산 솔루션을 쓰는 중개사무소가 Claude에서 우리 사무소의 매물, 고객(손님·물건지), 일정, 문의, 계약 만료 예정 매물을 대화로 찾아볼 수 있게 해 주는 플러그인입니다. 부기사 오피스를 연결한 사무소는 정리한 글과 매물 카드를 오피스 대화방으로 보낼 수도 있습니다. 보내기는 사용자가 요청하고 확인했을 때만 이루어집니다.
+부기사 부동산 솔루션을 쓰는 중개사무소의 관리자와 직원이 Claude·ChatGPT에서 우리 사무소의 매물, 고객(손님·물건지), 일정, 문의, 계약 만료 예정 매물을 대화로 찾아보고, 확인을 거쳐 일정을 등록·수정·삭제할 수 있게 해 주는 플러그인입니다. 결과는 연결한 계정이 솔루션 화면에서 볼 수 있는 범위와 같습니다. 부기사 오피스를 연결한 사무소는 정리한 글과 매물 카드를 오피스 대화방으로 보낼 수도 있습니다. 보내기는 사용자가 요청하고 확인했을 때만 이루어집니다.
 
-This plugin connects Claude to the Bugisa real-estate office solution used by Korean brokerage offices. It lets an office administrator search listings, customers, schedules, inquiries and expiring contracts in conversation, and, for offices that use Bugisa Office, post a summary and listing cards to an office chat room after the user explicitly asks and confirms.
+This plugin connects Claude and ChatGPT to the Bugisa real-estate office solution used by Korean brokerage offices. It lets office administrators and staff search listings, customers, schedules, inquiries and expiring contracts within their own account permissions, create, edit or delete schedules after confirming, and, for offices that use Bugisa Office, post a summary and listing cards to an office chat room after the user explicitly asks and confirms.
 
 ## 구성
 - `.mcp.json`: 부기사 원격 MCP 서버 `https://bugisa.com/mcp` (OAuth 로그인, API 키 없음)
-- `skills/bugisa`: 도구 사용 방법과 보내기 전 확인 규칙
+- `skills/bugisa`: 도구 사용 방법과 저장·보내기 전 확인 규칙
 
 ## 연결 방법
 1. 플러그인을 추가하고 부기사 커넥터의 「연결」을 누릅니다.
-2. 사무소 홈페이지 주소를 입력하고, 그 사무소 솔루션의 관리자로 로그인한 뒤 「허용하고 연결」을 누릅니다.
+2. 사무소 홈페이지 주소를 입력하고, 그 사무소 솔루션의 내 아이디(관리자·직원)로 로그인한 뒤 「허용하고 연결」을 누릅니다.
 
 자세한 안내: https://bugisa.com/ai-connect
 개인정보 처리: https://bugisa.com/ai-connect-privacy
