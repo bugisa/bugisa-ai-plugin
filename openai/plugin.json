@@ -35,43 +35,31 @@
                         {
                             "description": "조건으로 매물 검색",
                             "prompt": "화곡동 창고 50평 이상, 층고 6m 이상 매물 찾아줘",
-                            "tools_triggered": [
-                                "search_listings"
-                            ],
+                            "tools_triggered": "search_listings",
                             "expected_behavior": "매물 1건(번호 21627, 서울 강서구 화곡동 공장창고, 매매 95,000만원, 전용 70평, 층고 7m)을 동 단위 주소와 평·만원 단위로 보여준다."
                         },
                         {
                             "description": "매물 상세",
                             "prompt": "화곡동 창고 매물 자세히 보여줘",
-                            "tools_triggered": [
-                                "search_listings",
-                                "get_listing_detail"
-                            ],
+                            "tools_triggered": "search_listings, get_listing_detail",
                             "expected_behavior": "매물 21627의 상세(서울 강서구 화곡동 998-1, 제목 「[심사용 예시] 화곡동 대로변 창고 70평, 층고 7m」, 매매 95,000만원)를 보여준다. 이 계정은 소유자 정보 권한이 없어 소유자 항목은 비어 있다."
                         },
                         {
                             "description": "고객 찾기",
                             "prompt": "역삼동에서 사무실 찾는 손님 있어?",
-                            "tools_triggered": [
-                                "search_customers"
-                            ],
+                            "tools_triggered": "search_customers",
                             "expected_behavior": "손님 1명(김*시, 희망 지역 강남구 역삼동, 사무실, 보증금 최대 5,000만원·월세 최대 300만원, 2027년 1월 입주)을 보여준다. 이름은 가려져 있고 전화번호는 보이지 않는다."
                         },
                         {
                             "description": "계약 만료 예정",
                             "prompt": "6개월 안에 계약 끝나는 매물 알려줘",
-                            "tools_triggered": [
-                                "list_expiring_contracts"
-                            ],
+                            "tools_triggered": "list_expiring_contracts",
                             "expected_behavior": "계약 만료일이 2027-05-31인 역삼동 사무실 매물 21628(월세 보증금 3,000만원·월 250만원, 30평)을 보여준다."
                         },
                         {
                             "description": "손님 조건에 맞는 매물 찾기",
                             "prompt": "역삼동 사무실 찾는 손님한테 맞는 매물 있어?",
-                            "tools_triggered": [
-                                "search_customers",
-                                "search_listings"
-                            ],
+                            "tools_triggered": "search_customers, search_listings",
                             "expected_behavior": "손님의 희망 조건(역삼동 사무실, 보증금 5,000만원·월세 300만원 이하)과 매물 21628(보증금 3,000만원·월 250만원, 30평)을 비교해 맞는 매물로 소개한다."
                         }
                     ],
