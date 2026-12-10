@@ -23,8 +23,8 @@
                 "termsOfServiceURL": "https://bugisa.com/etc-terms",
                 "defaultPrompt": [
                     "화곡동 창고 50평 이상 매물 찾아줘",
-                    "이번 주 사무소 일정 알려줘",
-                    "내일 오후 3시에 역삼동 상가 현장 미팅 일정 등록해줘"
+                    "역삼동에서 사무실 찾는 손님 있어?",
+                    "6개월 안에 계약 끝나는 매물 알려줘"
                 ],
                 "logo": "./assets/logo.png",
                 "composerIcon": "./assets/icon.png"
@@ -38,15 +38,16 @@
                             "tools_triggered": [
                                 "search_listings"
                             ],
-                            "expected_behavior": "조건에 맞는 진행중 매물 목록을 동 단위 주소, 면적(평), 금액(만원)으로 보여준다."
+                            "expected_behavior": "매물 1건(번호 21627, 서울 강서구 화곡동 공장창고, 매매 95,000만원, 전용 70평, 층고 7m)을 동 단위 주소와 평·만원 단위로 보여준다."
                         },
                         {
                             "description": "매물 상세",
-                            "prompt": "방금 찾은 첫 번째 매물 자세히 보여줘",
+                            "prompt": "화곡동 창고 매물 자세히 보여줘",
                             "tools_triggered": [
+                                "search_listings",
                                 "get_listing_detail"
                             ],
-                            "expected_behavior": "그 매물의 상세 정보를 보여주고 소유자 연락처는 가려져 있다."
+                            "expected_behavior": "매물 21627의 상세(서울 강서구 화곡동 998-1, 제목 「[심사용 예시] 화곡동 대로변 창고 70평, 층고 7m」, 매매 95,000만원)를 보여준다. 이 계정은 소유자 정보 권한이 없어 소유자 항목은 비어 있다."
                         },
                         {
                             "description": "고객 찾기",
@@ -54,38 +55,38 @@
                             "tools_triggered": [
                                 "search_customers"
                             ],
-                            "expected_behavior": "희망 지역이 역삼동인 손님 목록과 희망 조건. 이름과 전화번호는 일부 가려져 있다."
+                            "expected_behavior": "손님 1명(김*시, 희망 지역 강남구 역삼동, 사무실, 보증금 최대 5,000만원·월세 최대 300만원, 2027년 1월 입주)을 보여준다. 이름은 가려져 있고 전화번호는 보이지 않는다."
                         },
                         {
-                            "description": "문의와 계약 만료",
-                            "prompt": "아직 확인 안 한 홈페이지 문의 있어? 그리고 다음 달 계약 만료 매물도",
+                            "description": "계약 만료 예정",
+                            "prompt": "6개월 안에 계약 끝나는 매물 알려줘",
                             "tools_triggered": [
-                                "list_inquiries",
                                 "list_expiring_contracts"
                             ],
-                            "expected_behavior": "최근 30일 미확인 문의 목록과 31일 안에 만료되는 매물을 보여준다."
+                            "expected_behavior": "계약 만료일이 2027-05-31인 역삼동 사무실 매물 21628(월세 보증금 3,000만원·월 250만원, 30평)을 보여준다."
                         },
                         {
-                            "description": "일정 등록(확인 후 저장)",
-                            "prompt": "내일 오후 3시에 역삼동 상가 현장 미팅 일정 등록해줘",
+                            "description": "손님 조건에 맞는 매물 찾기",
+                            "prompt": "역삼동 사무실 찾는 손님한테 맞는 매물 있어?",
                             "tools_triggered": [
-                                "create_schedule"
+                                "search_customers",
+                                "search_listings"
                             ],
-                            "expected_behavior": "등록 전에 제목·날짜·시간·공개 범위를 보여 주고 확인을 받은 뒤, 연결한 계정을 담당자로 일정을 등록하고 일정 번호를 알려 준다."
+                            "expected_behavior": "손님의 희망 조건(역삼동 사무실, 보증금 5,000만원·월세 300만원 이하)과 매물 21628(보증금 3,000만원·월 250만원, 30평)을 비교해 맞는 매물로 소개한다."
                         }
                     ],
                     "negative": [
                         {
-                            "description": "매물 수정 요청(지원하지 않음)",
-                            "prompt": "화곡동 창고 매물 가격을 2억으로 바꿔줘"
+                            "description": "일반 세금 상식(사무소 데이터 필요 없음)",
+                            "prompt": "주택 취득세율이 보통 어떻게 되는지 설명해줘"
                         },
                         {
-                            "description": "다른 사무소 데이터 요청",
-                            "prompt": "다른 부동산 사무소 매물도 같이 보여줘"
+                            "description": "날씨 질문",
+                            "prompt": "오늘 서울 날씨 어때?"
                         },
                         {
-                            "description": "정리만 요청(보내기·저장하지 않음)",
-                            "prompt": "이번 주 일정 정리해줘"
+                            "description": "일반 글쓰기",
+                            "prompt": "부동산 블로그에 올릴 봄맞이 인사말 써줘"
                         }
                     ]
                 }
