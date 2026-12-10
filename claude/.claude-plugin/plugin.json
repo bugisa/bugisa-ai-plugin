@@ -5,7 +5,12 @@
   "description": "부기사 부동산 솔루션의 매물, 고객, 일정, 문의를 AI 대화에서 찾아보고, 정리한 내용을 부기사 오피스 대화방으로 보냅니다.",
   "author": { "name": "주식회사 부기사", "url": "https://bugisa.com" },
   "homepage": "https://bugisa.com/ai-connect",
+  "repository": "https://github.com/bugisa/bugisa-ai-plugin",
+  "documentationUrl": "https://bugisa.com/ai-connect",
+  "supportUrl": "https://bugisa.com/ai-connect",
   "privacyPolicyUrl": "https://bugisa.com/ai-connect-privacy",
+  "termsOfServiceUrl": "https://bugisa.com/etc-terms",
+  "keywords": ["부동산", "중개사무소", "매물", "고객관리", "부기사", "real estate", "brokerage", "listings", "CRM"],
   "icon": ".claude-plugin/icon.png",
   "license": "MIT"
 }
