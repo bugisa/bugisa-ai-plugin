@@ -1,0 +1,5 @@
+{
+  "mcpServers": {
+    "bugisa": { "type": "http", "url": "https://bugisa.com/mcp" }
+  }
+}
