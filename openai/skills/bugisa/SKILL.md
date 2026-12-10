@@ -28,4 +28,4 @@ description: 부기사 부동산 솔루션(주거·상업용·종합형)의 매�
 - 대화방은 `list_office_rooms` 결과의 `room_id`로 정합니다. 매물 카드는 대화방 구성원 모두가 볼 수 있는 매물만 보낼 수 있습니다. 거절되면 그 이유를 그대로 전하고 글로만 보낼지 물어보세요.
 
 ## 연결
-연결 방법과 개인정보 처리는 https://bugisa.com/ai-connect 와 https://bugisa.com/ai-connect-privacy 에 있습니다.
+연결 방법과 개인정보 처리는 부기사 홈페이지의 「AI 연결 안내」와 「AI 연결 개인정보 처리 안내」 페이지에 있습니다.

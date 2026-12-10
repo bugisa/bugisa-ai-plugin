@@ -5,8 +5,8 @@
 This plugin connects Claude and ChatGPT to the Bugisa real-estate office solution used by Korean brokerage offices. It lets office administrators and staff search listings, customers, schedules, inquiries and expiring contracts within their own account permissions, create, edit or delete schedules after confirming, and, for offices that use Bugisa Office, post a summary and listing cards to an office chat room after the user explicitly asks and confirms.
 
 ## 구성
-- `.mcp.json`: 부기사 원격 MCP 서버 `https://bugisa.com/mcp` (OAuth 로그인, API 키 없음)
-- `skills/bugisa`: 도구 사용 방법과 저장·보내기 전 확인 규칙
+- 부기사 원격 MCP 서버 연결: 사무소 솔루션 아이디로 로그인해 연결합니다.
+- 스킬(bugisa): 도구 사용 방법과 저장·보내기 전 확인 규칙
 
 ## 연결 방법
 1. 플러그인을 추가하고 부기사 커넥터의 「연결」을 누릅니다.
@@ -18,10 +18,3 @@ This plugin connects Claude and ChatGPT to the Bugisa real-estate office solutio
 ## 문의
 주식회사 부기사 · bugisa@bugisa.com · 070-5236-4540
 
-## 파일 구성 (Claude · ChatGPT/Codex)
-도구는 모두 원격 서버(`https://bugisa.com/mcp`)에 있고, 두 폴더는 그 서버를 쓰도록 알려 주는 설정과 사용법(`skills/`)만 담습니다.
-
-| 폴더 | 쓰는 곳 |
-|---|---|
-| `claude/` | Claude 디렉터리 (이 저장소의 `claude` 폴더로 제출) |
-| `openai/` | ChatGPT·Codex (이 폴더를 ZIP으로 묶어 제출) |
